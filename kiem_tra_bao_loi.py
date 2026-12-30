@@ -1,5 +1,4 @@
 def set_price(prices, code, price):
-    # Có sẵn. Đổi giá bán của mã hàng code trong từ điển prices; giá phải lớn hơn 0 và mã phải đã có.
     if price <= 0:
         raise ValueError("giá phải lớn hơn 0")
     if code not in prices:
@@ -8,7 +7,6 @@ def set_price(prices, code, price):
 
 
 def expect_error(func, args, error_type, text=""):
-    # Trả "đạt" nếu func(*args) báo đúng error_type và lời báo lỗi chứa text; ngược lại trả lý do không đạt.
     try:
         func(*args)
     except error_type as error:
